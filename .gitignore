@@ -1,0 +1,48 @@
+# Application specific
+# Environment variables
+# IDEs
+# OS
+# Python
+# Reflex
+*$py.class
+*.db
+*.egg
+*.egg-info/
+*.html
+*.pdf
+*.png
+*.py[cod]
+*.so
+*.swo
+*.swp
+*~
+.DS_Store
+.Python
+.eggs/
+.env
+.idea/
+.installed.cfg
+.venv/
+.vscode/
+.web
+.web/
+ENV/
+Thumbs.db
+__pycache__/
+assets/
+assets/external/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+env/
+lib/
+lib64/
+outputs/
+parts/
+sdist/
+uploads/
+var/
+venv/
+wheels/

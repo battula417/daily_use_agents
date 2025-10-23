@@ -55,7 +55,7 @@ A powerful AI-powered web application that helps you perform common tasks with P
 
 1. **Clone the repository**
    ```bash
-   cd /Users/sneha/Documents/Projects/daily_use_agents
+   https://github.com/battula417/daily_use_agents.git
    ```
 
 2. **Create virtual environment**
